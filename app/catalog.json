@@ -1,0 +1,383 @@
+[
+  {
+    "title": "The Trooper",
+    "artist": "Iron Maiden",
+    "album": "Piece of Mind",
+    "seconds": 250,
+    "bpm": 161,
+    "role": "Familiar pick",
+    "sound": "Classic heavy metal",
+    "reference": "https://getsongbpm.com/song/the-trooper/EMVAN",
+    "genre": "metal"
+  },
+  {
+    "title": "Metabolic",
+    "artist": "Slipknot",
+    "album": "Iowa",
+    "seconds": 239,
+    "bpm": 194,
+    "role": "Album cut",
+    "sound": "Percussive extreme metal",
+    "reference": "https://getsongbpm.com/album/iowa/jPzY",
+    "genre": "metal"
+  },
+  {
+    "title": "Master of Puppets",
+    "artist": "Metallica",
+    "album": "Master of Puppets",
+    "seconds": 518,
+    "bpm": 220,
+    "role": "Familiar pick",
+    "sound": "Thrash metal",
+    "reference": "https://getsongbpm.com/album/master-of-puppets/OEBp",
+    "genre": "metal"
+  },
+  {
+    "title": "Suffocating Sight",
+    "artist": "Trivium",
+    "album": "Ascendancy",
+    "seconds": 227,
+    "bpm": 159,
+    "role": "Album cut",
+    "sound": "Melodic metalcore",
+    "reference": "https://getsongbpm.com/album/ascendancy/4R0p1",
+    "genre": "metal"
+  },
+  {
+    "title": "The Heretic Anthem",
+    "artist": "Slipknot",
+    "album": "Iowa",
+    "seconds": 254,
+    "bpm": 200,
+    "role": "Familiar pick",
+    "sound": "Percussive extreme metal",
+    "reference": "https://getsongbpm.com/album/iowa/jPzY",
+    "genre": "metal"
+  },
+  {
+    "title": "Damage, Inc.",
+    "artist": "Metallica",
+    "album": "Master of Puppets",
+    "seconds": 331,
+    "bpm": 182,
+    "role": "Album cut",
+    "sound": "Thrash metal",
+    "reference": "https://getsongbpm.com/album/master-of-puppets/OEBp",
+    "genre": "metal"
+  },
+  {
+    "title": "Like Light to the Flies",
+    "artist": "Trivium",
+    "album": "Ascendancy",
+    "seconds": 340,
+    "bpm": 212,
+    "role": "Familiar pick",
+    "sound": "Melodic metalcore",
+    "reference": "https://getsongbpm.com/album/ascendancy/4R0p1",
+    "genre": "metal"
+  },
+  {
+    "title": "Deja-Vu",
+    "aliases": [
+      "Deja Vu",
+      "Deja‐Vu"
+    ],
+    "artist": "Iron Maiden",
+    "album": "Somewhere in Time",
+    "seconds": 296,
+    "bpm": 188,
+    "role": "Album cut",
+    "sound": "Classic heavy metal",
+    "reference": "https://getsongbpm.com/song/deja-vu/P1zpz",
+    "genre": "metal"
+  },
+  {
+    "title": "Backbone",
+    "artist": "Gojira",
+    "album": "From Mars to Sirius",
+    "seconds": 258,
+    "bpm": 180,
+    "role": "Familiar pick",
+    "sound": "Progressive groove metal",
+    "genre": "metal",
+    "reference": "https://getsongbpm.com/album/from-mars-to-sirius/0YGMv"
+  },
+  {
+    "title": "From the Sky",
+    "artist": "Gojira",
+    "album": "From Mars to Sirius",
+    "seconds": 348,
+    "bpm": 174,
+    "role": "Album cut",
+    "sound": "Progressive groove metal",
+    "genre": "metal",
+    "reference": "https://getsongbpm.com/album/from-mars-to-sirius/0YGMv"
+  },
+  {
+    "title": "Incurably Innocent",
+    "artist": "At the Drive-In",
+    "album": "in•ter a•li•a",
+    "seconds": 206,
+    "bpm": 184,
+    "role": "Familiar pick",
+    "sound": "Post-hardcore",
+    "genre": "metal",
+    "reference": "https://getsongbpm.com/album/in-ter-a-li-a/1njAG"
+  },
+  {
+    "title": "Pendulum in a Peasant Dress",
+    "artist": "At the Drive-In",
+    "album": "in•ter a•li•a",
+    "seconds": 221,
+    "bpm": 172,
+    "role": "Album cut",
+    "sound": "Post-hardcore",
+    "genre": "metal",
+    "reference": "https://getsongbpm.com/album/in-ter-a-li-a/1njAG"
+  },
+  {
+    "title": "Rock It",
+    "artist": "Sub Focus",
+    "album": "Sub Focus",
+    "seconds": 275,
+    "bpm": 174,
+    "role": "Familiar pick",
+    "sound": "Festival drum and bass",
+    "genre": "edm",
+    "reference": "https://getsongbpm.com/album/sub-focus/m7N2E"
+  },
+  {
+    "title": "Deep Space",
+    "artist": "Sub Focus",
+    "album": "Sub Focus",
+    "seconds": 277,
+    "bpm": 174,
+    "role": "Album cut",
+    "sound": "Festival drum and bass",
+    "genre": "edm",
+    "reference": "https://getsongbpm.com/album/sub-focus/m7N2E"
+  },
+  {
+    "title": "Witchcraft",
+    "artist": "Pendulum",
+    "album": "Immersion",
+    "seconds": 253,
+    "bpm": 172,
+    "role": "Familiar pick",
+    "sound": "Rock / drum and bass",
+    "genre": "edm",
+    "reference": "https://getsongbpm.com/album/immersion/XkQPl"
+  },
+  {
+    "title": "Under the Waves",
+    "artist": "Pendulum",
+    "album": "Immersion",
+    "seconds": 295,
+    "bpm": 172,
+    "role": "Album cut",
+    "sound": "Rock / drum and bass",
+    "genre": "edm",
+    "reference": "https://getsongbpm.com/album/immersion/XkQPl"
+  },
+  {
+    "title": "Mantra",
+    "artist": "Noisia",
+    "album": "Outer Edges",
+    "seconds": 228,
+    "bpm": 171,
+    "role": "Familiar pick",
+    "sound": "Technical drum and bass",
+    "genre": "edm",
+    "reference": "https://getsongbpm.com/album/outer-edges/4DB2g"
+  },
+  {
+    "title": "Anomaly",
+    "artist": "Noisia",
+    "album": "Outer Edges",
+    "seconds": 243,
+    "bpm": 171,
+    "role": "Album cut",
+    "sound": "Technical drum and bass",
+    "genre": "edm",
+    "reference": "https://getsongbpm.com/album/outer-edges/4DB2g"
+  },
+  {
+    "title": "We Are the Energy",
+    "artist": "Metrik",
+    "album": "Ex Machina",
+    "seconds": 286,
+    "bpm": 174,
+    "role": "Familiar pick",
+    "sound": "Melodic drum and bass",
+    "genre": "edm",
+    "reference": "https://getsongbpm.com/album/ex-machina/K2vEn"
+  },
+  {
+    "title": "Thunderblade",
+    "artist": "Metrik",
+    "album": "Ex Machina",
+    "seconds": 275,
+    "bpm": 174,
+    "role": "Album cut",
+    "sound": "Melodic drum and bass",
+    "genre": "edm",
+    "reference": "https://getsongbpm.com/album/ex-machina/K2vEn"
+  },
+  {
+    "title": "Omen",
+    "artist": "The Prodigy",
+    "album": "Invaders Must Die",
+    "seconds": 216,
+    "bpm": 144,
+    "role": "Familiar pick",
+    "sound": "Rave / big beat",
+    "genre": "edm",
+    "reference": "https://getsongbpm.com/album/invaders-must-die/m2g9R"
+  },
+  {
+    "title": "Run with the Wolves",
+    "artist": "The Prodigy",
+    "album": "Invaders Must Die",
+    "seconds": 264,
+    "bpm": 165,
+    "role": "Album cut",
+    "sound": "Rave / big beat",
+    "genre": "edm",
+    "reference": "https://getsongbpm.com/album/invaders-must-die/m2g9R"
+  },
+  {
+    "title": "Elektrobank",
+    "artist": "The Chemical Brothers",
+    "album": "Dig Your Own Hole",
+    "seconds": 498,
+    "bpm": 167,
+    "role": "Album cut",
+    "sound": "Psychedelic breaks",
+    "genre": "edm",
+    "reference": "https://getsongbpm.com/album/dig-your-own-hole/89025"
+  },
+  {
+    "title": "Harder, Better, Faster, Stronger",
+    "artist": "Daft Punk",
+    "album": "Discovery",
+    "seconds": 224,
+    "bpm": 123,
+    "role": "Familiar pick",
+    "sound": "French house",
+    "genre": "edm",
+    "reference": "https://getsongbpm.com/album/discovery/B610k"
+  },
+  {
+    "title": "Superheroes",
+    "artist": "Daft Punk",
+    "album": "Discovery",
+    "seconds": 237,
+    "bpm": 140,
+    "role": "Album cut",
+    "sound": "French house",
+    "genre": "edm",
+    "reference": "https://getsongbpm.com/album/discovery/B610k"
+  },
+  {
+    "title": "'Till I Collapse",
+    "artist": "Eminem",
+    "album": "The Eminem Show",
+    "seconds": 299,
+    "bpm": 172,
+    "role": "Familiar pick",
+    "sound": "Anthem rap",
+    "genre": "rap",
+    "reference": "https://getsongbpm.com/album/the-eminem-show/EzgN",
+    "aliases": [
+      "Till I Collapse"
+    ]
+  },
+  {
+    "title": "Lie, Cheat, Steal",
+    "artist": "Run The Jewels",
+    "album": "Run the Jewels 2",
+    "seconds": 208,
+    "bpm": 166,
+    "role": "Familiar pick",
+    "sound": "Industrial rap",
+    "genre": "rap",
+    "reference": "https://getsongbpm.com/album/run-the-jewels-2/EXNQl"
+  },
+  {
+    "title": "Jeopardy",
+    "artist": "Run The Jewels",
+    "album": "Run the Jewels 2",
+    "seconds": 201,
+    "bpm": 179,
+    "role": "Album cut",
+    "sound": "Industrial rap",
+    "genre": "rap",
+    "reference": "https://getsongbpm.com/album/run-the-jewels-2/EXNQl"
+  },
+  {
+    "title": "PERCS | PERCZ",
+    "artist": "Denzel Curry",
+    "album": "TA13OO",
+    "seconds": 186,
+    "bpm": 160,
+    "role": "Familiar pick",
+    "sound": "Hard-edged rap",
+    "genre": "rap",
+    "reference": "https://getsongbpm.com/album/ta13oo/8xoYl"
+  },
+  {
+    "title": "I Don't Age",
+    "artist": "Royce Da 5'9\"",
+    "album": "The Allegory",
+    "seconds": 167,
+    "bpm": 164,
+    "role": "Album cut",
+    "sound": "Lyrical rap",
+    "genre": "rap",
+    "reference": "https://getsongbpm.com/album/the-allegory/4qqn1"
+  },
+  {
+    "title": "Pendulum",
+    "artist": "Royce Da 5'9\"",
+    "album": "The Allegory",
+    "seconds": 284,
+    "bpm": 175,
+    "role": "Album cut",
+    "sound": "Lyrical rap",
+    "genre": "rap",
+    "reference": "https://getsongbpm.com/album/the-allegory/4qqn1"
+  },
+  {
+    "title": "Blood on the Leaves",
+    "artist": "Kanye West",
+    "album": "Yeezus",
+    "seconds": 360,
+    "bpm": 171,
+    "role": "Familiar pick",
+    "sound": "Experimental rap",
+    "genre": "rap",
+    "reference": "https://getsongbpm.com/album/yeezus/Zrqyg"
+  },
+  {
+    "title": "Black Skinhead",
+    "artist": "Kanye West",
+    "album": "Yeezus",
+    "seconds": 188,
+    "bpm": 64,
+    "role": "Familiar pick",
+    "sound": "Experimental rap",
+    "genre": "rap",
+    "reference": "https://getsongbpm.com/album/yeezus/Zrqyg"
+  },
+  {
+    "title": "DNA.",
+    "artist": "Kendrick Lamar",
+    "album": "DAMN.",
+    "seconds": 185,
+    "bpm": 72,
+    "role": "Familiar pick",
+    "sound": "West Coast rap",
+    "genre": "rap",
+    "reference": "https://getsongbpm.com/song/dnapoint/EqjBJm"
+  }
+]

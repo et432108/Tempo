@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+const source=fs.readFileSync(new URL('../app/static/app.js',import.meta.url),'utf8');
+const helpers=source.slice(source.indexOf('function parsePrCue('));
+const ctx={URL};vm.createContext(ctx);vm.runInContext(helpers,ctx);
+assert.equal(ctx.parsePrCue('1:25'),85);
+assert.equal(ctx.parsePrCue('0:00'),0);
+assert.equal(ctx.parsePrCue(''),null);
+for(const invalid of ['abc','1:99','-1:20','2','NaN','3:2'])assert.throws(()=>ctx.parsePrCue(invalid));
+const id='5SY5frCFqxiQ62HfjUgqw7';
+for(const input of [id,`spotify:playlist:${id}`,`https://open.spotify.com/playlist/${id}?si=test`,`https://open.spotify.com/intl-de/playlist/${id}?si=test`])assert.equal(ctx.parsePlaylistId(input),id);
+for(const input of ['https://evil.test/playlist/'+id,'https://open.spotify.com/track/'+id,'https://name:pass@open.spotify.com/playlist/'+id,'javascript:alert(1)'])assert.throws(()=>ctx.parsePlaylistId(input));
+console.log('Frontend input checks passed: cue validation and Spotify playlist URL formats.');
